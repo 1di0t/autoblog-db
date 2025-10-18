@@ -1,0 +1,16 @@
+{
+  "compatibility_date": "2025-10-08",
+  "main": "src/index.ts",
+  "name": "autoblog-db",
+  "upload_source_maps": true,
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_id": "31ea854c-aaf3-42e4-8317-87d5e0e428f5",
+      "database_name": "autoblog-db"
+    }
+  ],
+  "observability": {
+    "enabled": true
+  }
+}
